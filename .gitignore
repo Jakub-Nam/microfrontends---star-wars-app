@@ -1,1 +1,7 @@
-node_modules
+# Ignoruj katalogi node_modules i cache Angulara we wszystkich podfolderach
+node_modules/
+choose-path/node_modules/
+shell/node_modules/
+.angular/cache/
+choose-path/.angular/cache/
+shell/.angular/cache/
